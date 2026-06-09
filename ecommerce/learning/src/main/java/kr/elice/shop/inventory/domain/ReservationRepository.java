@@ -1,0 +1,14 @@
+package kr.elice.shop.inventory.domain;
+
+import java.util.List;
+import java.util.Optional;
+
+/** 예약 저장소 포트입니다. */
+public interface ReservationRepository {
+
+    Reservation save(Reservation reservation);
+
+    Optional<Reservation> findById(String id);
+
+    List<Reservation> findByProductId(String productId);
+}

@@ -1,0 +1,5 @@
+rootProject.name = 'buddybuddy'
+
+// 버디버디 단일 모놀리식 모듈입니다.
+// 하나의 배포 단위 안에서 DDD bounded context 를
+// 패키지로 분리합니다: user · conversation · message.
